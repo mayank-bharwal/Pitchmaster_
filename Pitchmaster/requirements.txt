@@ -1,0 +1,12 @@
+
+customtkinter==5.2.2
+
+
+
+
+matplotlib==3.8.4
+numpy==1.26.4
+
+pillow==10.3.0
+pygame==2.5.2
+
